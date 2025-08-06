@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyKons | Your Konvention Portal</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Applying the Inter font to the body */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Simple scrollbar styling for a more modern look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1f2937;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4f46e5;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6366f1;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- Main Container -->
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Header Section -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight">
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-500">MyKons</span>
+            </h1>
+            <p class="mt-4 text-lg sm:text-xl text-gray-400 max-w-3xl mx-auto">
+                Your ultimate portal to the world's most exciting entertainment conventions. Discover, plan, and get hyped for your next big adventure.
+            </p>
+        </header>
+
+        <!-- Conventions Grid -->
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Convention Card 1: Comic-Con International -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-indigo-500/40 transition-shadow duration-300 ease-in-out flex flex-col">
+                <img class="w-full h-56 object-cover" src="https://placehold.co/600x400/1a202c/ffffff?text=Comic-Con" alt="Comic-Con International banner with superheroes" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1a202c/ffffff?text=Image+Not+Found';">
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">Comic-Con International</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">The legendary multi-genre convention celebrating comics, film, TV, and all things pop culture. Experience exclusive panels, celebrity meet-and-greets, and a world-famous cosplay scene.</p>
+                    <div class="mt-auto">
+                        <div class="flex justify-between items-center text-sm text-gray-300 mb-4">
+                            <span class="font-semibold">📍 San Diego, CA</span>
+                            <span class="font-semibold">🗓️ July 23-26, 2026</span>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 rounded-lg transition-colors duration-300">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Convention Card 2: E3 (Electronic Entertainment Expo) -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-green-500/40 transition-shadow duration-300 ease-in-out flex flex-col">
+                <img class="w-full h-56 object-cover" src="https://placehold.co/600x400/2d3748/ffffff?text=E3+Gaming" alt="E3 gaming convention with neon lights" onerror="this.onerror=null;this.src='https://placehold.co/600x400/2d3748/ffffff?text=Image+Not+Found';">
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">E3 (Electronic Entertainment Expo)</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">The premier trade event for the video game industry. Get a first look at the most anticipated games, witness groundbreaking announcements, and connect with developers from around the globe.</p>
+                     <div class="mt-auto">
+                        <div class="flex justify-between items-center text-sm text-gray-300 mb-4">
+                            <span class="font-semibold">📍 Los Angeles, CA</span>
+                            <span class="font-semibold">🗓️ June 8-11, 2026</span>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-green-600 hover:bg-green-700 text-white font-semibold py-2 rounded-lg transition-colors duration-300">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Convention Card 3: Anime Expo -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-pink-500/40 transition-shadow duration-300 ease-in-out flex flex-col">
+                <img class="w-full h-56 object-cover" src="https://placehold.co/600x400/4a5568/ffffff?text=Anime+Expo" alt="Anime Expo with vibrant anime characters" onerror="this.onerror=null;this.src='https://placehold.co/600x400/4a5568/ffffff?text=Image+Not+Found';">
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">Anime Expo</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">North America's largest celebration of Japanese pop culture. Immerse yourself in the world of anime and manga with screenings, industry panels, concerts, and an expansive artist alley.</p>
+                     <div class="mt-auto">
+                        <div class="flex justify-between items-center text-sm text-gray-300 mb-4">
+                            <span class="font-semibold">📍 Los Angeles, CA</span>
+                            <span class="font-semibold">🗓️ July 1-4, 2026</span>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-pink-600 hover:bg-pink-700 text-white font-semibold py-2 rounded-lg transition-colors duration-300">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Convention Card 4: Dragon Con -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-red-500/40 transition-shadow duration-300 ease-in-out flex flex-col">
+                <img class="w-full h-56 object-cover" src="https://placehold.co/600x400/718096/ffffff?text=Dragon+Con" alt="Dragon Con fantasy and sci-fi cosplay" onerror="this.onerror=null;this.src='https://placehold.co/600x400/718096/ffffff?text=Image+Not+Found';">
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">Dragon Con</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">A fan-run convention covering sci-fi, fantasy, gaming, and comics. Known for its incredible parade, 24-hour programming, and a strong sense of community among attendees.</p>
+                     <div class="mt-auto">
+                        <div class="flex justify-between items-center text-sm text-gray-300 mb-4">
+                            <span class="font-semibold">📍 Atlanta, GA</span>
+                            <span class="font-semibold">🗓️ Sep 3-7, 2026</span>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-red-600 hover:bg-red-700 text-white font-semibold py-2 rounded-lg transition-colors duration-300">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Convention Card 5: PAX West -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-blue-500/40 transition-shadow duration-300 ease-in-out flex flex-col">
+                <img class="w-full h-56 object-cover" src="https://placehold.co/600x400/a0aec0/000000?text=PAX+West" alt="PAX West gaming festival" onerror="this.onerror=null;this.src='https://placehold.co/600x400/a0aec0/000000?text=Image+Not+Found';">
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">PAX West</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">One of the largest gaming festivals, focusing on community and culture. Enjoy hands-on demos of upcoming indie and AAA games, tabletop gaming halls, and lively tournaments.</p>
+                     <div class="mt-auto">
+                        <div class="flex justify-between items-center text-sm text-gray-300 mb-4">
+                            <span class="font-semibold">📍 Seattle, WA</span>
+                            <span class="font-semibold">🗓️ Sep 4-7, 2026</span>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-lg transition-colors duration-300">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Convention Card 6: Star Wars Celebration -->
+            <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-yellow-500/40 transition-shadow duration-300 ease-in-out flex flex-col">
+                <img class="w-full h-56 object-cover" src="https://placehold.co/600x400/cbd5e0/000000?text=SW+Celebration" alt="Star Wars Celebration with lightsabers" onerror="this.onerror=null;this.src='https://placehold.co/600x400/cbd5e0/000000?text=Image+Not+Found';">
+                <div class="p-6 flex-grow flex flex-col">
+                    <h3 class="text-2xl font-bold text-white mb-2">Star Wars Celebration</h3>
+                    <p class="text-gray-400 mb-4 flex-grow">The ultimate fan experience for a galaxy far, far away. Join fellow fans for major announcements, immersive exhibits, screenings, and exclusive merchandise from the Star Wars universe.</p>
+                     <div class="mt-auto">
+                        <div class="flex justify-between items-center text-sm text-gray-300 mb-4">
+                            <span class="font-semibold">📍 Anaheim, CA</span>
+                            <span class="font-semibold">🗓️ May 1-4, 2026</span>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-yellow-600 hover:bg-yellow-700 text-white font-semibold py-2 rounded-lg transition-colors duration-300">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-16 text-gray-500">
+            <p>&copy; 2025 Con-Verse. All rights reserved.</p>
+            <p>Your adventure awaits.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
